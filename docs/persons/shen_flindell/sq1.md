@@ -12,6 +12,7 @@
 
 | Date | Age | Single | Average | Awards | Solve 1 | Solve 2 | Solve 3 | Solve 4 | Solve 5 | Video |
 | :--: | :--: | --: | --: | :--: | --: | --: | --: | --: | --: | :-- |
+| [2026-11-23](../../results/2026-11-23/sq1.md) | 50+ | **23.21** | 34.91 | 🏆 🥇 ⚡ | 38.40 | **23.21** | 28.58 | 43.28 | 37.76 | [Desktop](https://www.facebook.com/events/1210140691537502/permalink/1221247887093449) / [Mobile](https://m.facebook.com/events/1210140691537502?view=permalink&id=1221247887093449) |
 | [2026-11-09](../../results/2026-11-09/sq1.md) | 50+ | 30.67 | 33.73 | 🥈 | 32.86 | 36.97 | 33.91 | 34.41 | 30.67 | [Desktop](https://www.facebook.com/events/3222157581508474/permalink/3235911973466368) / [Mobile](https://m.facebook.com/events/3222157581508474?view=permalink&id=3235911973466368) |
 | [2026-10-26](../../results/2026-10-26/sq1.md) | 50+ | 26.16 | **28.72** | 🏆 🥇 🔥 | 27.35 | 38.44 | 26.16 | 28.07 | 30.75 | [Desktop](https://www.facebook.com/events/967818159246008/permalink/968729245821566) / [Mobile](https://m.facebook.com/events/967818159246008?view=permalink&id=968729245821566) |
 | [2026-10-12](../../results/2026-10-12/sq1.md) | 50+ | 31.42 | 39.48 | 🏆 🥇 | 37.62 | 31.42 | 34.78 | 46.67 | 46.04 | [Desktop](https://www.facebook.com/events/1620881793110012/permalink/1627950675736457) / [Mobile](https://m.facebook.com/events/1620881793110012?view=permalink&id=1627950675736457) |

@@ -6,6 +6,13 @@
 
 <span style="white-space: nowrap;">🏆 = overall winner</span>, <span style="white-space: nowrap;">🥇 = 1st senior</span>, <span style="white-space: nowrap;">🥈 = 2nd senior</span>, <span style="white-space: nowrap;">🥉 = 3rd senior</span>, <span style="white-space: nowrap;">💥 = overall record (age group)</span>, <span style="white-space: nowrap;">🔥 = PR average</span>, <span style="white-space: nowrap;">⚡ = PR single</span>.
 
+#### [2026-11-23](../../results/2026-11-23/333fm.md)
+
+| # | Name | Age | 🌍 | Single | Average | Awards | Solution |
+| :--: | :-- | :--: | :--: | :--: | :--: | :--: | :-- |
+| 1 | [Shawn Boucké](../../persons/shawn_boucke/333fm.md) | 40+ | <i class="flag flag-US" /> | 24 | 27.00 | 🏆 🥇 🔥 ⚡ | [Desktop](https://www.facebook.com/events/1510282637657715/permalink/1513264924026153) / [Mobile](https://m.facebook.com/events/1510282637657715?view=permalink&id=1513264924026153) |
+| 2 | [Shen Flindell](../../persons/shen_flindell/333fm.md) | 50+ | <i class="flag flag-AU" /> | 28 | 30.67 | 🥈 | [Desktop](https://www.facebook.com/events/1510282637657715/permalink/1513512267334752) / [Mobile](https://m.facebook.com/events/1510282637657715?view=permalink&id=1513512267334752) |
+
 #### [2026-11-09](../../results/2026-11-09/333fm.md)
 
 | # | Name | Age | 🌍 | Single | Average | Awards | Solution |

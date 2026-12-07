@@ -6,6 +6,13 @@
 
 <span style="white-space: nowrap;">🏆 = overall winner</span>, <span style="white-space: nowrap;">🥇 = 1st senior</span>, <span style="white-space: nowrap;">🥈 = 2nd senior</span>, <span style="white-space: nowrap;">🥉 = 3rd senior</span>, <span style="white-space: nowrap;">💥 = overall record (age group)</span>, <span style="white-space: nowrap;">🔥 = PR average</span>, <span style="white-space: nowrap;">⚡ = PR single</span>.
 
+#### [2026-11-23](../../results/2026-11-23/555.md)
+
+| # | Name | Age | 🌍 | Single | Average | Awards | Video |
+| :--: | :-- | :--: | :--: | --: | --: | :--: | :-- |
+| 1 | [Shen Flindell](../../persons/shen_flindell/555.md) | 50+ | <i class="flag flag-AU" /> | 1:40.11 | 1:45.13 | 🏆 🥇 | [Desktop](https://www.facebook.com/events/1521269476487161/permalink/1531628745451234) / [Mobile](https://m.facebook.com/events/1521269476487161?view=permalink&id=1531628745451234) |
+| 2 | [Pete Lee](../../persons/pete_lee/555.md) | 40+ | <i class="flag flag-GB" /> | 1:40.89 | 2:00.30 | 🥈 | [Desktop](https://www.facebook.com/events/1521269476487161/permalink/1526271089320333) / [Mobile](https://m.facebook.com/events/1521269476487161?view=permalink&id=1526271089320333) |
+
 #### [2026-11-09](../../results/2026-11-09/555.md)
 
 | # | Name | Age | 🌍 | Single | Average | Awards | Video |

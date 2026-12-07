@@ -6,6 +6,14 @@
 
 <span style="white-space: nowrap;">🏆 = overall winner</span>, <span style="white-space: nowrap;">🥇 = 1st senior</span>, <span style="white-space: nowrap;">🥈 = 2nd senior</span>, <span style="white-space: nowrap;">🥉 = 3rd senior</span>, <span style="white-space: nowrap;">💥 = overall record (age group)</span>, <span style="white-space: nowrap;">🔥 = PR average</span>, <span style="white-space: nowrap;">⚡ = PR single</span>.
 
+#### [2026-11-23](../../results/2026-11-23/pyram.md)
+
+| # | Name | Age | 🌍 | Single | Average | Awards | Video |
+| :--: | :-- | :--: | :--: | --: | --: | :--: | :-- |
+| 1 | [Barry Loether](../../persons/barry_loether/pyram.md) | 40+ | <i class="flag flag-US" /> | 7.69 | 7.86 | 🏆 🥇 🔥 ⚡ | [Desktop](https://www.facebook.com/events/1210140691537502/permalink/1224921450059426) / [Mobile](https://m.facebook.com/events/1210140691537502?view=permalink&id=1224921450059426) |
+| 2 | [Danielle Kay](../../persons/danielle_kay/pyram.md) | 40+ | <i class="flag flag-AU" /> | 4.86 | 9.51 | 🥈 ⚡ | [Desktop](https://www.facebook.com/events/1210140691537502/permalink/1218090570742514) / [Mobile](https://m.facebook.com/events/1210140691537502?view=permalink&id=1218090570742514) |
+| 3 | [Shen Flindell](../../persons/shen_flindell/pyram.md) | 50+ | <i class="flag flag-AU" /> | 7.79 | 10.86 | 🥉 | [Desktop](https://www.facebook.com/events/1210140691537502/permalink/1212373704647534) / [Mobile](https://m.facebook.com/events/1210140691537502?view=permalink&id=1212373704647534) |
+
 #### [2026-11-09](../../results/2026-11-09/pyram.md)
 
 | # | Name | Age | 🌍 | Single | Average | Awards | Video |

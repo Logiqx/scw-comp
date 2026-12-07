@@ -6,6 +6,14 @@
 
 <span style="white-space: nowrap;">🏆 = overall winner</span>, <span style="white-space: nowrap;">🥇 = 1st senior</span>, <span style="white-space: nowrap;">🥈 = 2nd senior</span>, <span style="white-space: nowrap;">🥉 = 3rd senior</span>, <span style="white-space: nowrap;">💥 = overall record (age group)</span>, <span style="white-space: nowrap;">🔥 = PR average</span>, <span style="white-space: nowrap;">⚡ = PR single</span>.
 
+#### [2026-11-23](../../results/2026-11-23/333oh.md)
+
+| # | Name | Age | 🌍 | Single | Average | Awards | Video |
+| :--: | :-- | :--: | :--: | --: | --: | :--: | :-- |
+| 1 | [Shen Flindell](../../persons/shen_flindell/333oh.md) | 50+ | <i class="flag flag-AU" /> | 21.08 | 24.93 | 🏆 🥇 | [Desktop](https://www.facebook.com/events/2226142064598683/permalink/2239005069979049) / [Mobile](https://m.facebook.com/events/2226142064598683?view=permalink&id=2239005069979049) |
+| 2 | [Barry Loether](../../persons/barry_loether/333oh.md) | 40+ | <i class="flag flag-US" /> | 21.32 | 26.07 | 🥈 🔥 ⚡ | [Desktop](https://www.facebook.com/events/2226142064598683/permalink/2240381673174722) / [Mobile](https://m.facebook.com/events/2226142064598683?view=permalink&id=2240381673174722) |
+| 3 | [Danielle Kay](../../persons/danielle_kay/333oh.md) | 40+ | <i class="flag flag-AU" /> | 34.37 | 37.72 | 🥉 | [Desktop](https://www.facebook.com/events/2226142064598683/permalink/2240176743195215) / [Mobile](https://m.facebook.com/events/2226142064598683?view=permalink&id=2240176743195215) |
+
 #### [2026-11-09](../../results/2026-11-09/333oh.md)
 
 | # | Name | Age | 🌍 | Single | Average | Awards | Video |

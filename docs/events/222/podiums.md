@@ -6,6 +6,14 @@
 
 <span style="white-space: nowrap;">🏆 = overall winner</span>, <span style="white-space: nowrap;">🥇 = 1st senior</span>, <span style="white-space: nowrap;">🥈 = 2nd senior</span>, <span style="white-space: nowrap;">🥉 = 3rd senior</span>, <span style="white-space: nowrap;">💥 = overall record (age group)</span>, <span style="white-space: nowrap;">🔥 = PR average</span>, <span style="white-space: nowrap;">⚡ = PR single</span>.
 
+#### [2026-11-23](../../results/2026-11-23/222.md)
+
+| # | Name | Age | 🌍 | Single | Average | Awards | Video |
+| :--: | :-- | :--: | :--: | --: | --: | :--: | :-- |
+| 1 | [Barry Loether](../../persons/barry_loether/222.md) | 40+ | <i class="flag flag-US" /> | 3.64 | 5.69 | 🏆 🥇 | [Desktop](https://www.facebook.com/events/2226142064598683/permalink/2240372283175661) / [Mobile](https://m.facebook.com/events/2226142064598683?view=permalink&id=2240372283175661) |
+| 2 | [Veronika Rose](../../persons/veronika_rose/222.md) | 40+ | <i class="flag flag-SK" /> | 5.32 | 6.21 | 🥈 | [Desktop](https://www.facebook.com/events/2226142064598683/permalink/2236668576879365) / [Mobile](https://m.facebook.com/events/2226142064598683?view=permalink&id=2236668576879365) |
+| 3 | [Danielle Kay](../../persons/danielle_kay/222.md) | 40+ | <i class="flag flag-AU" /> | 4.89 | 6.22 | 🥉 🔥 | [Desktop](https://www.facebook.com/events/2226142064598683/permalink/2233746667171556) / [Mobile](https://m.facebook.com/events/2226142064598683?view=permalink&id=2233746667171556) |
+
 #### [2026-11-09](../../results/2026-11-09/222.md)
 
 | # | Name | Age | 🌍 | Single | Average | Awards | Video |

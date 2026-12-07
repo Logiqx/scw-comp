@@ -6,6 +6,14 @@
 
 <span style="white-space: nowrap;">🏆 = overall winner</span>, <span style="white-space: nowrap;">🥇 = 1st senior</span>, <span style="white-space: nowrap;">🥈 = 2nd senior</span>, <span style="white-space: nowrap;">🥉 = 3rd senior</span>, <span style="white-space: nowrap;">💥 = overall record (age group)</span>, <span style="white-space: nowrap;">🔥 = PR average</span>, <span style="white-space: nowrap;">⚡ = PR single</span>.
 
+#### [2026-11-23](../../results/2026-11-23/666.md)
+
+| # | Name | Age | 🌍 | Single | Average | Awards | Video |
+| :--: | :-- | :--: | :--: | --: | --: | :--: | :-- |
+| 1 | [Shen Flindell](../../persons/shen_flindell/666.md) | 50+ | <i class="flag flag-AU" /> | 2:42.80 | 2:53.45 | 🏆 🥇 | [Desktop](https://www.facebook.com/events/1521269476487161/permalink/1528642102416565) / [Mobile](https://m.facebook.com/events/1521269476487161?view=permalink&id=1528642102416565) |
+| 2 | [Lino Nicola Grasso](../../persons/lino_nicola_grasso/666.md) | 40+ | <i class="flag flag-IT" /> | 4:13.79 | 4:27.89 | 🥈 | [Desktop](https://www.facebook.com/events/1521269476487161/permalink/1534595765154532) / [Mobile](https://m.facebook.com/events/1521269476487161?view=permalink&id=1534595765154532) |
+| 3 | [Danielle Kay](../../persons/danielle_kay/666.md) | 40+ | <i class="flag flag-AU" /> | 4:42.35 | DNF | 🥉 | [Desktop](https://www.facebook.com/events/1521269476487161/permalink/1534920251788750) / [Mobile](https://m.facebook.com/events/1521269476487161?view=permalink&id=1534920251788750) |
+
 #### [2026-11-09](../../results/2026-11-09/666.md)
 
 | # | Name | Age | 🌍 | Single | Average | Awards | Video |

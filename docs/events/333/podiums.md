@@ -6,6 +6,14 @@
 
 <span style="white-space: nowrap;">🏆 = overall winner</span>, <span style="white-space: nowrap;">🥇 = 1st senior</span>, <span style="white-space: nowrap;">🥈 = 2nd senior</span>, <span style="white-space: nowrap;">🥉 = 3rd senior</span>, <span style="white-space: nowrap;">💥 = overall record (age group)</span>, <span style="white-space: nowrap;">🔥 = PR average</span>, <span style="white-space: nowrap;">⚡ = PR single</span>.
 
+#### [2026-11-23](../../results/2026-11-23/333.md)
+
+| # | Name | Age | 🌍 | Single | Average | Awards | Video |
+| :--: | :-- | :--: | :--: | --: | --: | :--: | :-- |
+| 1 | [Toby Chamberlain](../../persons/toby_chamberlain/333.md) | 50+ | <i class="flag flag-AU" /> | 14.52 | 16.87 | 🏆 🥇 | [Desktop](https://www.facebook.com/events/2226142064598683/permalink/2238201313392758) / [Mobile](https://m.facebook.com/events/2226142064598683?view=permalink&id=2238201313392758) |
+| 2 | [Shen Flindell](../../persons/shen_flindell/333.md) | 50+ | <i class="flag flag-AU" /> | 16.53 | 18.55 | 🥈 | [Desktop](https://www.facebook.com/events/2226142064598683/permalink/2235906630288893) / [Mobile](https://m.facebook.com/events/2226142064598683?view=permalink&id=2235906630288893) |
+| 3 | [Veronika Rose](../../persons/veronika_rose/333.md) | 40+ | <i class="flag flag-SK" /> | 17.44 | 19.98 | 🥉 | [Desktop](https://www.facebook.com/events/2226142064598683/permalink/2236650946881128) / [Mobile](https://m.facebook.com/events/2226142064598683?view=permalink&id=2236650946881128) |
+
 #### [2026-11-09](../../results/2026-11-09/333.md)
 
 | # | Name | Age | 🌍 | Single | Average | Awards | Video |

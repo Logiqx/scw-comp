@@ -12,6 +12,7 @@
 
 | Date | Age | Single | Average | Awards | Solve 1 | Solve 2 | Solve 3 | Solve 4 | Solve 5 | Video |
 | :--: | :--: | --: | --: | :--: | --: | --: | --: | --: | --: | :-- |
+| [2026-11-23](../../results/2026-11-23/skewb.md) | 40+ | **5.71** | 9.46 | 🥈 ⚡ | 7.09 | **5.71** | 13.95 | 10.73 | 10.57 | [Desktop](https://www.facebook.com/events/1210140691537502/permalink/1224400050111566) / [Mobile](https://m.facebook.com/events/1210140691537502?view=permalink&id=1224400050111566) |
 | [2026-11-09](../../results/2026-11-09/skewb.md) | 40+ | 6.15 | **7.54** | 🏆 🥇 🔥 | 9.00 | 6.24 | 6.15 | 8.64 | 7.73 | [Desktop](https://www.facebook.com/events/3222157581508474/permalink/3240902692967296) / [Mobile](https://m.facebook.com/events/3222157581508474?view=permalink&id=3240902692967296) |
 | [2026-10-26](../../results/2026-10-26/skewb.md) | 40+ | 6.28 | **7.75** | 🏆 🥇 🔥 | 7.33 | 6.85 | 10.39 | 9.07 | 6.28 | [Desktop](https://www.facebook.com/events/967818159246008/permalink/974845651876592) / [Mobile](https://m.facebook.com/events/967818159246008?view=permalink&id=974845651876592) |
 | [2026-09-28](../../results/2026-09-28/skewb.md) | 40+ | **5.98** | **8.13** | 🏆 🥇 🔥 ⚡ | **5.98** | 7.35 | 10.78 | 11.77 | 6.25 | [Desktop](https://www.facebook.com/events/1776263393420998/permalink/1782212566159414) / [Mobile](https://m.facebook.com/events/1776263393420998?view=permalink&id=1782212566159414) |

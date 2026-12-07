@@ -50,9 +50,9 @@
 | [Richard Taylor](../../persons/richard_taylor/333.md) | 50+ | <i class="flag flag-GB" /> | 21.16 | 25.61 |  |  | 🔥 x 3, ⚡ x 3 |
 | [Robert Summerfield](../../persons/robert_summerfield/333.md) | 50+ | <i class="flag flag-GB" /> | 18.87 | 22.71 |  |  | 🔥 x 9, ⚡ x 7 |
 | [Rodney Gardner](../../persons/rodney_gardner/333.md) | 50+ | <i class="flag flag-US" /> | 15.85 | 19.60 |  | 🥈 x 7, 🥉 x 5 | 🔥 x 7, ⚡ x 4 |
-| [Shen Flindell](../../persons/shen_flindell/333.md) | 50+ | <i class="flag flag-AU" /> | 12.75 | 15.70 | 🏆 x 3 | 🥇 x 3, 🥈 x 9, 🥉 x 24 | 🔥 x 6, ⚡ x 3 |
+| [Shen Flindell](../../persons/shen_flindell/333.md) | 50+ | <i class="flag flag-AU" /> | 12.75 | 15.70 | 🏆 x 3 | 🥇 x 3, 🥈 x 10, 🥉 x 24 | 🔥 x 6, ⚡ x 3 |
 | [Tim Shaw](../../persons/tim_shaw/333.md) | 50+ | <i class="flag flag-GB" /> | 14.38 | 15.74 | 🏆 x 4 | 🥇 x 4, 🥈 x 1, 🥉 x 1 | 🔥 x 2, ⚡ x 2 |
-| [Toby Chamberlain](../../persons/toby_chamberlain/333.md) | 50+ | <i class="flag flag-AU" /> | 12.27 | 14.69 | 🏆 x 9 | 🥇 x 27, 🥈 x 52, 🥉 x 39 | 🔥 x 20, ⚡ x 16 |
+| [Toby Chamberlain](../../persons/toby_chamberlain/333.md) | 50+ | <i class="flag flag-AU" /> | 12.27 | 14.69 | 🏆 x 10 | 🥇 x 28, 🥈 x 52, 🥉 x 39 | 🔥 x 20, ⚡ x 16 |
 | [Wojciech Poljanowski](../../persons/wojciech_poljanowski/333.md) | 50+ | <i class="flag flag-PL" /> | 17.30 | 22.13 |  |  | 🔥 x 4, ⚡ x 1 |
 
 #### Over 40
@@ -142,7 +142,7 @@
 | [Ross Richard Bambrey](../../persons/ross_richard_bambrey/333.md) | 40+ | <i class="flag flag-GB" /> | 25.82 | 31.41 |  |  | 🔥 x 4, ⚡ x 6 |
 | [Sam Hodgetts](../../persons/sam_hodgetts/333.md) | 40+ | <i class="flag flag-AU" /> | 34.34 | 45.23 |  |  | 🔥 x 1, ⚡ x 1 |
 | [Shawn Boucké](../../persons/shawn_boucke/333.md) | 40+ | <i class="flag flag-US" /> | 12.93 | 14.76 | 🏆 x 18 | 🥈 x 1 | 💥 x 2, 🔥 x 6, ⚡ x 4 |
-| [Shen Flindell](../../persons/shen_flindell/333.md) | 50+ | <i class="flag flag-AU" /> | 12.75 | 15.70 | 🏆 x 3 | 🥇 x 3, 🥈 x 9, 🥉 x 24 | 🔥 x 6, ⚡ x 3 |
+| [Shen Flindell](../../persons/shen_flindell/333.md) | 50+ | <i class="flag flag-AU" /> | 12.75 | 15.70 | 🏆 x 3 | 🥇 x 3, 🥈 x 10, 🥉 x 24 | 🔥 x 6, ⚡ x 3 |
 | [Stanley Watt](../../persons/stanley_watt/333.md) | 40+ | <i class="flag flag-CA" /> | 22.03 | 25.64 |  |  | 🔥 x 1, ⚡ x 1 |
 | [Stuart Salmon](../../persons/stuart_salmon/333.md) | 40+ | <i class="flag flag-GB" /> | 22.76 | 32.89 |  |  | 🔥 x 1, ⚡ x 1 |
 | [Taryn Stys](../../persons/taryn_stys/333.md) | 40+ | <i class="flag flag-US" /> | 22.12 | 27.46 |  |  | 🔥 x 3, ⚡ x 2 |
@@ -150,9 +150,9 @@
 | [Thierry Boisivon](../../persons/thierry_boisivon/333.md) | 40+ | <i class="flag flag-FR" /> | 13.85 | 15.44 |  | 🥇 x 1, 🥈 x 3, 🥉 x 5 | 🔥 x 3, ⚡ x 6 |
 | [Tim Shaw](../../persons/tim_shaw/333.md) | 50+ | <i class="flag flag-GB" /> | 14.38 | 15.74 | 🏆 x 4 | 🥇 x 4, 🥈 x 1, 🥉 x 1 | 🔥 x 2, ⚡ x 2 |
 | [Timothy Salay](../../persons/timothy_salay/333.md) | 40+ | <i class="flag flag-US" /> | 24.45 | 31.22 |  |  | 🔥 x 3, ⚡ x 4 |
-| [Toby Chamberlain](../../persons/toby_chamberlain/333.md) | 50+ | <i class="flag flag-AU" /> | 12.27 | 14.69 | 🏆 x 9 | 🥇 x 27, 🥈 x 52, 🥉 x 39 | 🔥 x 20, ⚡ x 16 |
+| [Toby Chamberlain](../../persons/toby_chamberlain/333.md) | 50+ | <i class="flag flag-AU" /> | 12.27 | 14.69 | 🏆 x 10 | 🥇 x 28, 🥈 x 52, 🥉 x 39 | 🔥 x 20, ⚡ x 16 |
 | [Vani Muthukrishnan](../../persons/vani_muthukrishnan/333.md) | 40+ | <i class="flag flag-IN" /> | 19.25 | 21.09 |  | 🥈 x 1 | 🔥 x 2, ⚡ x 3 |
-| [Veronika Rose](../../persons/veronika_rose/333.md) | 40+ | <i class="flag flag-SK" /> | 15.68 | 18.82 |  | 🥉 x 3 | 🔥 x 3, ⚡ x 4 |
+| [Veronika Rose](../../persons/veronika_rose/333.md) | 40+ | <i class="flag flag-SK" /> | 15.68 | 18.82 |  | 🥉 x 4 | 🔥 x 3, ⚡ x 4 |
 | [Wojciech Poljanowski](../../persons/wojciech_poljanowski/333.md) | 50+ | <i class="flag flag-PL" /> | 17.30 | 22.13 |  |  | 🔥 x 4, ⚡ x 1 |
 | [Yi-Wei Chen](../../persons/yi_wei_chen/333.md) | 40+ | <i class="flag flag-TW" /> | 14.80 | 16.83 |  | 🥇 x 1, 🥈 x 6, 🥉 x 11 | 🔥 x 8, ⚡ x 4 |
 | [Yoann Lecoeur](../../persons/yoann_lecoeur/333.md) | 40+ | <i class="flag flag-FR" /> | 16.76 | 20.93 |  |  | 🔥 x 2, ⚡ x 3 |

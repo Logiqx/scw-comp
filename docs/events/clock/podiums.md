@@ -6,6 +6,14 @@
 
 <span style="white-space: nowrap;">🏆 = overall winner</span>, <span style="white-space: nowrap;">🥇 = 1st senior</span>, <span style="white-space: nowrap;">🥈 = 2nd senior</span>, <span style="white-space: nowrap;">🥉 = 3rd senior</span>, <span style="white-space: nowrap;">💥 = overall record (age group)</span>, <span style="white-space: nowrap;">🔥 = PR average</span>, <span style="white-space: nowrap;">⚡ = PR single</span>.
 
+#### [2026-11-23](../../results/2026-11-23/clock.md)
+
+| # | Name | Age | 🌍 | Single | Average | Awards | Video |
+| :--: | :-- | :--: | :--: | --: | --: | :--: | :-- |
+| 1 | [Shen Flindell](../../persons/shen_flindell/clock.md) | 50+ | <i class="flag flag-AU" /> | 6.90 | 8.21 | 🏆 🥇 💥 🔥 ⚡ | [Desktop](https://www.facebook.com/events/1210140691537502/permalink/1219020890649482) / [Mobile](https://m.facebook.com/events/1210140691537502?view=permalink&id=1219020890649482) |
+| 2 | [Lino Nicola Grasso](../../persons/lino_nicola_grasso/clock.md) | 40+ | <i class="flag flag-IT" /> | 7.53 | 9.12 | 🥈 🔥 ⚡ | [Desktop](https://www.facebook.com/events/1210140691537502/permalink/1219506020600969) / [Mobile](https://m.facebook.com/events/1210140691537502?view=permalink&id=1219506020600969) |
+| 3 | [Veronika Rose](../../persons/veronika_rose/clock.md) | 40+ | <i class="flag flag-SK" /> | 8.46 | 9.38 | 🥉 🔥 ⚡ | [Desktop](https://www.facebook.com/events/1210140691537502/permalink/1215682374316667) / [Mobile](https://m.facebook.com/events/1210140691537502?view=permalink&id=1215682374316667) |
+
 #### [2026-11-09](../../results/2026-11-09/clock.md)
 
 | # | Name | Age | 🌍 | Single | Average | Awards | Video |

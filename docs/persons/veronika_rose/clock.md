@@ -12,6 +12,7 @@
 
 | Date | Age | Single | Average | Awards | Solve 1 | Solve 2 | Solve 3 | Solve 4 | Solve 5 | Video |
 | :--: | :--: | --: | --: | :--: | --: | --: | --: | --: | --: | :-- |
+| [2026-11-23](../../results/2026-11-23/clock.md) | 40+ | **8.46** | **9.38** | 🥉 🔥 ⚡ | 9.08 | 13.04 | 9.80 | **8.46** | 9.25 | [Desktop](https://www.facebook.com/events/1210140691537502/permalink/1215682374316667) / [Mobile](https://m.facebook.com/events/1210140691537502?view=permalink&id=1215682374316667) |
 | [2026-11-09](../../results/2026-11-09/clock.md) | 40+ | 9.54 | 11.45 |  | DNF | 10.24 | 9.74 | 14.37 | 9.54 | [Desktop](https://www.facebook.com/events/3222157581508474/permalink/3225991071125125) / [Mobile](https://m.facebook.com/events/3222157581508474?view=permalink&id=3225991071125125) |
 | [2026-10-26](../../results/2026-10-26/clock.md) | 40+ | 9.53 | 10.26 | 🥉 | 11.23 | 9.53 | 9.97 | 14.63 | 9.59 | [Desktop](https://www.facebook.com/events/967818159246008/permalink/968634929164331) / [Mobile](https://m.facebook.com/events/967818159246008?view=permalink&id=968634929164331) |
 | [2026-10-12](../../results/2026-10-12/clock.md) | 40+ | **8.91** | 10.88 | 🥉 ⚡ | 11.44 | 9.86 | **8.91** | 11.33 | 13.13 | [Desktop](https://www.facebook.com/events/1620881793110012/permalink/1622196172978574) / [Mobile](https://m.facebook.com/events/1620881793110012?view=permalink&id=1622196172978574) |
