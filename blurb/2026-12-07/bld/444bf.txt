@@ -1,0 +1,5 @@
+R' B R U L R' U R2 F' U2 B' D2 R2 F2 B L' D Fw2 D' Rw2 Uw2 B U2 F' R2 U' L2 B Rw2 F' Rw Fw2 Rw2 F L2 U2 Fw' Rw U Fw' Uw' F' x y2
+F' U D2 L2 D2 B2 R U2 L D2 R B L2 U' R2 D2 L' U' L Fw2 D' F2 Uw2 Rw2 R' Fw2 D F2 Uw2 D' Fw' U' L D' L2 Rw D F' Rw' Uw' Fw2 D' R' x2
+D2 L' D' L2 D2 L2 D F2 L2 R2 D2 B R D2 L' B L D' R Uw2 Fw2 B' D Rw2 L2 Fw2 U' D B U L2 F Rw' B2 L' U Uw B Rw2 Uw2 Fw F U x' y'
+R F2 R' U' L D' B' R2 B2 U2 L2 B2 D F2 B2 R2 L2 U R' B' Uw2 R' Fw2 D2 U' L2 Uw2 R U F2 Rw2 Uw2 U F' L Fw' F2 Rw2 Fw' Rw' Fw Rw2 B U' Fw' Rw2 x2 y'
+D2 F' U2 B2 D2 L2 B' U2 F U L B F U F R2 U R U Uw2 R' Uw2 B2 D2 L' Fw2 Rw2 U R Uw2 R Uw2 Fw' B Uw2 R' Fw L Uw' L2 Uw Rw' F L' x' y2

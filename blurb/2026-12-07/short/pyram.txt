@@ -1,0 +1,7 @@
+R' U' B U' R B U R L' B' R l'
+L U L B' U B' U B' U' L' U' l' r'
+L U L B U' B' R B L' U' L u r' b
+B L B R L U B L U B' L' u' l' r b
+B R U B' R' U' B U R B' U u' l
+L' B' U L' B' R' B L' U R' L u' l' r b'
+B L B' U' R L' B R L R' L r' b'
