@@ -6,6 +6,12 @@
 
 <span style="white-space: nowrap;">🏆 = overall winner</span>, <span style="white-space: nowrap;">🥇 = 1st senior</span>, <span style="white-space: nowrap;">🥈 = 2nd senior</span>, <span style="white-space: nowrap;">🥉 = 3rd senior</span>, <span style="white-space: nowrap;">💥 = overall record (age group)</span>, <span style="white-space: nowrap;">🔥 = PR average</span>, <span style="white-space: nowrap;">⚡ = PR single</span>.
 
+#### [2026-12-07](../../results/2026-12-07/777.md)
+
+| # | Name | Age | 🌍 | Single | Average | Awards | Video |
+| :--: | :-- | :--: | :--: | --: | --: | :--: | :-- |
+| 1 | [Shen Flindell](../../persons/shen_flindell/777.md) | 50+ | <i class="flag flag-AU" /> | 4:12.63 | 4:22.31 | 🏆 🥇 | [Desktop](https://www.facebook.com/events/2007166017139500/permalink/2018657995990302) / [Mobile](https://m.facebook.com/events/2007166017139500?view=permalink&id=2018657995990302) |
+
 #### [2026-11-23](../../results/2026-11-23/777.md)
 
 | # | Name | Age | 🌍 | Single | Average | Awards | Video |

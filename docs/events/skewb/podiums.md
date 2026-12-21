@@ -6,6 +6,14 @@
 
 <span style="white-space: nowrap;">🏆 = overall winner</span>, <span style="white-space: nowrap;">🥇 = 1st senior</span>, <span style="white-space: nowrap;">🥈 = 2nd senior</span>, <span style="white-space: nowrap;">🥉 = 3rd senior</span>, <span style="white-space: nowrap;">💥 = overall record (age group)</span>, <span style="white-space: nowrap;">🔥 = PR average</span>, <span style="white-space: nowrap;">⚡ = PR single</span>.
 
+#### [2026-12-07](../../results/2026-12-07/skewb.md)
+
+| # | Name | Age | 🌍 | Single | Average | Awards | Video |
+| :--: | :-- | :--: | :--: | --: | --: | :--: | :-- |
+| 1 | [Shen Flindell](../../persons/shen_flindell/skewb.md) | 50+ | <i class="flag flag-AU" /> | 6.67 | 8.74 | 🏆 🥇 | [Desktop](https://www.facebook.com/events/1159418910348225/permalink/1162900036666779) / [Mobile](https://m.facebook.com/events/1159418910348225?view=permalink&id=1162900036666779) |
+| 2 | [Eric Dodson](../../persons/eric_dodson/skewb.md) | 50+ | <i class="flag flag-US" /> | 7.04 | 9.89 | 🥈 ⚡ | [Desktop](https://www.facebook.com/events/1159418910348225/permalink/1163740199916096) / [Mobile](https://m.facebook.com/events/1159418910348225?view=permalink&id=1163740199916096) |
+| 3 | [Tim Shaw](../../persons/tim_shaw/skewb.md) | 50+ | <i class="flag flag-GB" /> | 9.79 | 10.34 | 🥉 | [Desktop](https://www.facebook.com/events/1159418910348225/permalink/1172938722329577) / [Mobile](https://m.facebook.com/events/1159418910348225?view=permalink&id=1172938722329577) |
+
 #### [2026-11-23](../../results/2026-11-23/skewb.md)
 
 | # | Name | Age | 🌍 | Single | Average | Awards | Video |

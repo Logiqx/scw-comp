@@ -8,10 +8,11 @@
 
 #### Skewb Results
 
-<span style="white-space: nowrap;">🥇 = 1st senior</span>, <span style="white-space: nowrap;">🥈 = 2nd senior</span>, <span style="white-space: nowrap;">🥉 = 3rd senior</span>, <span style="white-space: nowrap;">🔥 = PR average</span>, <span style="white-space: nowrap;">⚡ = PR single</span>.
+<span style="white-space: nowrap;">🏆 = overall winner</span>, <span style="white-space: nowrap;">🥇 = 1st senior</span>, <span style="white-space: nowrap;">🥈 = 2nd senior</span>, <span style="white-space: nowrap;">🥉 = 3rd senior</span>, <span style="white-space: nowrap;">🔥 = PR average</span>, <span style="white-space: nowrap;">⚡ = PR single</span>.
 
 | Date | Age | Single | Average | Awards | Solve 1 | Solve 2 | Solve 3 | Solve 4 | Solve 5 | Video |
 | :--: | :--: | --: | --: | :--: | --: | --: | --: | --: | --: | :-- |
+| [2026-12-07](../../results/2026-12-07/skewb.md) | 50+ | 6.67 | 8.74 | 🏆 🥇 | 10.88 | 8.08 | 11.71 | 7.25 | 6.67 | [Desktop](https://www.facebook.com/events/1159418910348225/permalink/1162900036666779) / [Mobile](https://m.facebook.com/events/1159418910348225?view=permalink&id=1162900036666779) |
 | [2026-11-23](../../results/2026-11-23/skewb.md) | 50+ | 6.65 | 9.96 | 🥉 | 10.08 | 6.65 | 12.80 | 10.30 | 9.51 | [Desktop](https://www.facebook.com/events/1210140691537502/permalink/1222337596984478) / [Mobile](https://m.facebook.com/events/1210140691537502?view=permalink&id=1222337596984478) |
 | [2026-11-09](../../results/2026-11-09/skewb.md) | 50+ | **6.31** | **8.20** | 🥈 🔥 ⚡ | 8.72 | 15.76 | **6.31** | 7.17 | 8.72 | [Desktop](https://www.facebook.com/events/3222157581508474/permalink/3234538820270350) / [Mobile](https://m.facebook.com/events/3222157581508474?view=permalink&id=3234538820270350) |
 | [2026-10-26](../../results/2026-10-26/skewb.md) | 50+ | 9.78 | 11.55 | 🥉 | 12.01 | 12.69 | 10.94 | 9.78 | 11.70 | [Desktop](https://www.facebook.com/events/967818159246008/permalink/972492472111910) / [Mobile](https://m.facebook.com/events/967818159246008?view=permalink&id=972492472111910) |

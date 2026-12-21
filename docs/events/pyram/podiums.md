@@ -6,6 +6,14 @@
 
 <span style="white-space: nowrap;">🏆 = overall winner</span>, <span style="white-space: nowrap;">🥇 = 1st senior</span>, <span style="white-space: nowrap;">🥈 = 2nd senior</span>, <span style="white-space: nowrap;">🥉 = 3rd senior</span>, <span style="white-space: nowrap;">💥 = overall record (age group)</span>, <span style="white-space: nowrap;">🔥 = PR average</span>, <span style="white-space: nowrap;">⚡ = PR single</span>.
 
+#### [2026-12-07](../../results/2026-12-07/pyram.md)
+
+| # | Name | Age | 🌍 | Single | Average | Awards | Video |
+| :--: | :-- | :--: | :--: | --: | --: | :--: | :-- |
+| 1 | [Barry Loether](../../persons/barry_loether/pyram.md) | 40+ | <i class="flag flag-US" /> | 6.11 | 6.99 | 🏆 🥇 🔥 ⚡ | [Desktop](https://www.facebook.com/events/1159418910348225/permalink/1172725002350949) / [Mobile](https://m.facebook.com/events/1159418910348225?view=permalink&id=1172725002350949) |
+| 2 | [Lino Nicola Grasso](../../persons/lino_nicola_grasso/pyram.md) | 40+ | <i class="flag flag-IT" /> | 8.08 | 9.83 | 🥈 🔥 ⚡ | [Desktop](https://www.facebook.com/events/1159418910348225/permalink/1163333106623472) / [Mobile](https://m.facebook.com/events/1159418910348225?view=permalink&id=1163333106623472) |
+| 3 | [Veronika Rose](../../persons/veronika_rose/pyram.md) | 40+ | <i class="flag flag-SK" /> | 8.97 | 11.12 | 🥉 | [Desktop](https://www.facebook.com/events/1159418910348225/permalink/1160319613591488) / [Mobile](https://m.facebook.com/events/1159418910348225?view=permalink&id=1160319613591488) |
+
 #### [2026-11-23](../../results/2026-11-23/pyram.md)
 
 | # | Name | Age | 🌍 | Single | Average | Awards | Video |

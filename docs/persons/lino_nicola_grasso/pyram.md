@@ -12,6 +12,7 @@
 
 | Date | Age | Single | Average | Awards | Solve 1 | Solve 2 | Solve 3 | Solve 4 | Solve 5 | Video |
 | :--: | :--: | --: | --: | :--: | --: | --: | --: | --: | --: | :-- |
+| [2026-12-07](../../results/2026-12-07/pyram.md) | 40+ | **8.08** | **9.83** | 🥈 🔥 ⚡ | 11.00 | 8.18 | 13.13 | 10.31 | **8.08** | [Desktop](https://www.facebook.com/events/1159418910348225/permalink/1163333106623472) / [Mobile](https://m.facebook.com/events/1159418910348225?view=permalink&id=1163333106623472) |
 | [2026-10-26](../../results/2026-10-26/pyram.md) | 40+ | 8.64 | **10.08** | 🥈 🔥 | 9.52 | 8.64 | 14.75 | 9.71 | 11.01 | [Desktop](https://www.facebook.com/events/967818159246008/permalink/974840535210437) / [Mobile](https://m.facebook.com/events/967818159246008?view=permalink&id=974840535210437) |
 | [2026-09-28](../../results/2026-09-28/pyram.md) | 40+ | **8.29** | **11.29** | 🥉 🔥 ⚡ | 9.10 | 11.58 | 13.18 | **8.29** | 14.88 | [Desktop](https://www.facebook.com/events/1776263393420998/permalink/1786939055686765) / [Mobile](https://m.facebook.com/events/1776263393420998?view=permalink&id=1786939055686765) |
 

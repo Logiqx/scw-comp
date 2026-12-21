@@ -6,6 +6,14 @@
 
 <span style="white-space: nowrap;">🏆 = overall winner</span>, <span style="white-space: nowrap;">🥇 = 1st senior</span>, <span style="white-space: nowrap;">🥈 = 2nd senior</span>, <span style="white-space: nowrap;">🥉 = 3rd senior</span>, <span style="white-space: nowrap;">💥 = overall record (age group)</span>, <span style="white-space: nowrap;">🔥 = PR average</span>, <span style="white-space: nowrap;">⚡ = PR single</span>.
 
+#### [2026-12-07](../../results/2026-12-07/fto.md)
+
+| # | Name | Age | 🌍 | Single | Average | Awards | Video |
+| :--: | :-- | :--: | :--: | --: | --: | :--: | :-- |
+| 1 | [Lino Nicola Grasso](../../persons/lino_nicola_grasso/fto.md) | 40+ | <i class="flag flag-IT" /> | 41.86 | 51.39 | 🏆 🥇 🔥 ⚡ | [Desktop](https://www.facebook.com/events/1549817750533668/permalink/1563955915786518) / [Mobile](https://m.facebook.com/events/1549817750533668?view=permalink&id=1563955915786518) |
+| 2 | [Shen Flindell](../../persons/shen_flindell/fto.md) | 50+ | <i class="flag flag-AU" /> | 42.40 | 54.56 | 🥈 💥 ⚡ | [Desktop](https://www.facebook.com/events/1549817750533668/permalink/1552123983636378) / [Mobile](https://m.facebook.com/events/1549817750533668?view=permalink&id=1552123983636378) |
+| 3 | [Gabriele Bellan](../../persons/gabriele_bellan/fto.md) | 40+ | <i class="flag flag-IT" /> | 2:02.26 | 2:32.02 | 🥉 🔥 ⚡ | [Desktop](https://www.facebook.com/events/1549817750533668/permalink/1556139016568208) / [Mobile](https://m.facebook.com/events/1549817750533668?view=permalink&id=1556139016568208) |
+
 #### [2026-11-23](../../results/2026-11-23/fto.md)
 
 | # | Name | Age | 🌍 | Single | Average | Awards | Video |

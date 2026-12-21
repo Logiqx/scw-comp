@@ -12,9 +12,11 @@
 | :-- | --: | --: | :-- | :-- |
 | [3x3x3](333.md) | 18.56 | 22.31 |  | 🔥 x 3, ⚡ x 3 |
 | [4x4x4](444.md) | 1:11.04 | 1:18.61 | 🥉 x 2 | 🔥 x 3, ⚡ x 2 |
-| [Megaminx](minx.md) | 2:01.60 | 2:10.13 |  | 🔥 x 2, ⚡ x 3 |
-| [Clock](clock.md) | 13.96 | 16.97 |  | 🔥 x 3, ⚡ x 3 |
-| [3x3x3 BLD](333bf.md) | 2:41.48 | - |  | ⚡ x 2 |
+| [Megaminx](minx.md) | 1:50.76 | 2:10.13 |  | 🔥 x 2, ⚡ x 4 |
+| [Pyraminx](pyram.md) | 9.28 | 15.85 |  | 🔥 x 1, ⚡ x 1 |
+| [Clock](clock.md) | 12.29 | 14.15 |  | 🔥 x 4, ⚡ x 4 |
+| [3x3x3 BLD](333bf.md) | 1:53.29 | - | 🥈 x 1 | ⚡ x 3 |
+| [FTO](fto.md) | 2:02.26 | 2:32.02 | 🥉 x 1 | 🔥 x 1, ⚡ x 1 |
 
 <!-- Global site tag (gtag.js) - Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-86348435-3"></script>

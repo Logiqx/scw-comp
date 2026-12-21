@@ -6,6 +6,14 @@
 
 <span style="white-space: nowrap;">🏆 = overall winner</span>, <span style="white-space: nowrap;">🥇 = 1st senior</span>, <span style="white-space: nowrap;">🥈 = 2nd senior</span>, <span style="white-space: nowrap;">🥉 = 3rd senior</span>, <span style="white-space: nowrap;">💥 = overall record (age group)</span>, <span style="white-space: nowrap;">🔥 = PR average</span>, <span style="white-space: nowrap;">⚡ = PR single</span>.
 
+#### [2026-12-07](../../results/2026-12-07/444.md)
+
+| # | Name | Age | 🌍 | Single | Average | Awards | Video |
+| :--: | :-- | :--: | :--: | --: | --: | :--: | :-- |
+| 1 | [Barry Loether](../../persons/barry_loether/444.md) | 40+ | <i class="flag flag-US" /> | 54.09 | 55.52 | 🏆 🥇 🔥 | [Desktop](https://www.facebook.com/events/2007166017139500/permalink/2024419175414184) / [Mobile](https://m.facebook.com/events/2007166017139500?view=permalink&id=2024419175414184) |
+| 2 | [Shen Flindell](../../persons/shen_flindell/444.md) | 50+ | <i class="flag flag-AU" /> | 57.19 | 1:00.21 | 🥈 | [Desktop](https://www.facebook.com/events/2007166017139500/permalink/2013140996542002) / [Mobile](https://m.facebook.com/events/2007166017139500?view=permalink&id=2013140996542002) |
+| 3 | [Lino Nicola Grasso](../../persons/lino_nicola_grasso/444.md) | 40+ | <i class="flag flag-IT" /> | 1:08.23 | 1:12.11 | 🥉 | [Desktop](https://www.facebook.com/events/2007166017139500/permalink/2017745762748192) / [Mobile](https://m.facebook.com/events/2007166017139500?view=permalink&id=2017745762748192) |
+
 #### [2026-11-23](../../results/2026-11-23/444.md)
 
 | # | Name | Age | 🌍 | Single | Average | Awards | Video |

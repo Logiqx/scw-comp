@@ -6,6 +6,14 @@
 
 <span style="white-space: nowrap;">🏆 = overall winner</span>, <span style="white-space: nowrap;">🥇 = 1st senior</span>, <span style="white-space: nowrap;">🥈 = 2nd senior</span>, <span style="white-space: nowrap;">🥉 = 3rd senior</span>, <span style="white-space: nowrap;">💥 = overall record (age group)</span>, <span style="white-space: nowrap;">🔥 = PR average</span>, <span style="white-space: nowrap;">⚡ = PR single</span>.
 
+#### [2026-12-07](../../results/2026-12-07/222.md)
+
+| # | Name | Age | 🌍 | Single | Average | Awards | Video |
+| :--: | :-- | :--: | :--: | --: | --: | :--: | :-- |
+| 1 | [Barry Loether](../../persons/barry_loether/222.md) | 40+ | <i class="flag flag-US" /> | 3.46 | 4.84 | 🏆 🥇 | [Desktop](https://www.facebook.com/events/1853939815646306/permalink/1867636057610015) / [Mobile](https://m.facebook.com/events/1853939815646306?view=permalink&id=1867636057610015) |
+| 2 | [Veronika Rose](../../persons/veronika_rose/222.md) | 40+ | <i class="flag flag-SK" /> | 5.45 | 6.02 | 🥈 | [Desktop](https://www.facebook.com/events/1853939815646306/permalink/1863117731395181) / [Mobile](https://m.facebook.com/events/1853939815646306?view=permalink&id=1863117731395181) |
+| 3 | [Shen Flindell](../../persons/shen_flindell/222.md) | 50+ | <i class="flag flag-AU" /> | 5.82 | 6.44 | 🥉 | [Desktop](https://www.facebook.com/events/1159418910348225/permalink/1170395882583861) / [Mobile](https://m.facebook.com/events/1159418910348225?view=permalink&id=1170395882583861) |
+
 #### [2026-11-23](../../results/2026-11-23/222.md)
 
 | # | Name | Age | 🌍 | Single | Average | Awards | Video |

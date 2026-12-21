@@ -6,6 +6,13 @@
 
 <span style="white-space: nowrap;">🏆 = overall winner</span>, <span style="white-space: nowrap;">🥇 = 1st senior</span>, <span style="white-space: nowrap;">🥈 = 2nd senior</span>, <span style="white-space: nowrap;">🥉 = 3rd senior</span>, <span style="white-space: nowrap;">💥 = overall record (age group)</span>, <span style="white-space: nowrap;">🔥 = PR average</span>, <span style="white-space: nowrap;">⚡ = PR single</span>.
 
+#### [2026-12-07](../../results/2026-12-07/333mbf.md)
+
+| # | Name | Age | 🌍 | Single | Awards | Video |
+| :--: | :-- | :--: | :--: | :--: | :--: | :-- |
+| 1 | [Shen Flindell](../../persons/shen_flindell/333mbf.md) | 50+ | <i class="flag flag-AU" /> | 12/14 in 59:55 | 🏆 🥇 | [Desktop](https://www.facebook.com/events/1201087285990115/permalink/1206853655413478) / [Mobile](https://m.facebook.com/events/1201087285990115?view=permalink&id=1206853655413478) |
+| 2 | [Toby Chamberlain](../../persons/toby_chamberlain/333mbf.md) | 50+ | <i class="flag flag-AU" /> | 10/13 in 52:56 | 🥈 | [Desktop](https://www.facebook.com/events/1201087285990115/permalink/1213490428083134) / [Mobile](https://m.facebook.com/events/1201087285990115?view=permalink&id=1213490428083134) |
+
 #### [2026-11-23](../../results/2026-11-23/333mbf.md)
 
 | # | Name | Age | 🌍 | Single | Awards | Video |

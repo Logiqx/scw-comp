@@ -6,6 +6,14 @@
 
 <span style="white-space: nowrap;">🏆 = overall winner</span>, <span style="white-space: nowrap;">🥇 = 1st senior</span>, <span style="white-space: nowrap;">🥈 = 2nd senior</span>, <span style="white-space: nowrap;">🥉 = 3rd senior</span>, <span style="white-space: nowrap;">💥 = overall record (age group)</span>, <span style="white-space: nowrap;">🔥 = PR average</span>, <span style="white-space: nowrap;">⚡ = PR single</span>.
 
+#### [2026-12-07](../../results/2026-12-07/555.md)
+
+| # | Name | Age | 🌍 | Single | Average | Awards | Video |
+| :--: | :-- | :--: | :--: | --: | --: | :--: | :-- |
+| 1 | [Shen Flindell](../../persons/shen_flindell/555.md) | 50+ | <i class="flag flag-AU" /> | 1:30.75 | 1:32.29 | 🏆 🥇 💥 🔥 | [Desktop](https://www.facebook.com/events/2007166017139500/permalink/2017317642791004) / [Mobile](https://m.facebook.com/events/2007166017139500?view=permalink&id=2017317642791004) |
+| 2 | [Lino Nicola Grasso](../../persons/lino_nicola_grasso/555.md) | 40+ | <i class="flag flag-IT" /> | 2:15.22 | 2:25.89 | 🥈 | [Desktop](https://www.facebook.com/events/2007166017139500/permalink/2017738552748913) / [Mobile](https://m.facebook.com/events/2007166017139500?view=permalink&id=2017738552748913) |
+| 3 | [Tim Shaw](../../persons/tim_shaw/555.md) | 50+ | <i class="flag flag-GB" /> | 2:41.89 | 3:00.47 | 🥉 🔥 ⚡ | [Desktop](https://www.facebook.com/events/2007166017139500/permalink/2024951528694282) / [Mobile](https://m.facebook.com/events/2007166017139500?view=permalink&id=2024951528694282) |
+
 #### [2026-11-23](../../results/2026-11-23/555.md)
 
 | # | Name | Age | 🌍 | Single | Average | Awards | Video |

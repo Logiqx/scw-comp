@@ -33,7 +33,8 @@
 | [Mickey Doyle](../../persons/mickey_doyle/555.md) | 50+ | <i class="flag flag-US" /> | 2:15.82 | 2:34.85 |  | 🥈 x 4, 🥉 x 14 | 🔥 x 18, ⚡ x 14 |
 | [Peter Andersson](../../persons/peter_andersson/555.md) | 60+ | <i class="flag flag-SE" /> | 4:15.39 | 4:47.75 |  |  | 💥 x 2, 🔥 x 2, ⚡ x 2 |
 | [Peter Douthwright](../../persons/peter_douthwright/555.md) | 50+ | <i class="flag flag-CA" /> | 5:50.00 | DNF |  |  | ⚡ x 1 |
-| [Shen Flindell](../../persons/shen_flindell/555.md) | 50+ | <i class="flag flag-AU" /> | 1:20.33 | 1:34.23 | 🏆 x 13 | 🥇 x 14, 🥈 x 31, 🥉 x 17 | 💥 x 6, 🔥 x 6, ⚡ x 4 |
+| [Shen Flindell](../../persons/shen_flindell/555.md) | 50+ | <i class="flag flag-AU" /> | 1:20.33 | 1:32.29 | 🏆 x 14 | 🥇 x 15, 🥈 x 31, 🥉 x 17 | 💥 x 7, 🔥 x 7, ⚡ x 4 |
+| [Tim Shaw](../../persons/tim_shaw/555.md) | 50+ | <i class="flag flag-GB" /> | 2:41.89 | 3:00.47 |  | 🥉 x 1 | 🔥 x 1, ⚡ x 1 |
 
 #### Over 40
 
@@ -68,7 +69,7 @@
 | [Koen Heltzel](../../persons/koen_heltzel/555.md) | 40+ | <i class="flag flag-NL" /> | 2:22.13 | 2:41.98 |  |  | 🔥 x 2, ⚡ x 2 |
 | [Konsta Jukka](../../persons/konsta_jukka/555.md) | 40+ | <i class="flag flag-FI" /> | 1:24.80 | 1:36.81 | 🏆 x 8 | 🥇 x 10, 🥈 x 13, 🥉 x 1 | 🔥 x 12, ⚡ x 7 |
 | [Kristina Lim](../../persons/kristina_lim/555.md) | 50+ | <i class="flag flag-US" /> | 5:22.24 | DNF |  |  | ⚡ x 2 |
-| [Lino Nicola Grasso](../../persons/lino_nicola_grasso/555.md) | 40+ | <i class="flag flag-IT" /> | 1:56.00 | 2:16.94 |  | 🥈 x 1, 🥉 x 4 | 🔥 x 3, ⚡ x 2 |
+| [Lino Nicola Grasso](../../persons/lino_nicola_grasso/555.md) | 40+ | <i class="flag flag-IT" /> | 1:56.00 | 2:16.94 |  | 🥈 x 2, 🥉 x 4 | 🔥 x 3, ⚡ x 2 |
 | [Lisa Kucala](../../persons/lisa_kucala/555.md) | 60+ | <i class="flag flag-US" /> | 2:28.42 | 2:37.87 |  | 🥉 x 2 | 💥 x 12, 🔥 x 8, ⚡ x 14 |
 | [Michael George](../../persons/michael_george/555.md) | 40+ | <i class="flag flag-GB" /> | 1:43.65 | 2:00.85 | 🏆 x 1 | 🥇 x 2, 🥈 x 4, 🥉 x 9 | 🔥 x 5, ⚡ x 5 |
 | [Michael Orger](../../persons/michael_orger/555.md) | 50+ | <i class="flag flag-GB" /> | 2:48.86 | 3:00.24 |  |  | 🔥 x 1, ⚡ x 1 |
@@ -78,7 +79,8 @@
 | [Peter Douthwright](../../persons/peter_douthwright/555.md) | 50+ | <i class="flag flag-CA" /> | 5:50.00 | DNF |  |  | ⚡ x 1 |
 | [Raúl Morales](../../persons/raul_morales/555.md) | 40+ | <i class="flag flag-ES" /> | 2:17.13 | 2:27.99 |  |  | 🔥 x 1, ⚡ x 1 |
 | [Ross Richard Bambrey](../../persons/ross_richard_bambrey/555.md) | 40+ | <i class="flag flag-GB" /> | 3:12.23 | 3:25.05 |  |  | 🔥 x 2, ⚡ x 2 |
-| [Shen Flindell](../../persons/shen_flindell/555.md) | 50+ | <i class="flag flag-AU" /> | 1:20.33 | 1:34.23 | 🏆 x 13 | 🥇 x 14, 🥈 x 31, 🥉 x 17 | 💥 x 6, 🔥 x 6, ⚡ x 4 |
+| [Shen Flindell](../../persons/shen_flindell/555.md) | 50+ | <i class="flag flag-AU" /> | 1:20.33 | 1:32.29 | 🏆 x 14 | 🥇 x 15, 🥈 x 31, 🥉 x 17 | 💥 x 7, 🔥 x 7, ⚡ x 4 |
+| [Tim Shaw](../../persons/tim_shaw/555.md) | 50+ | <i class="flag flag-GB" /> | 2:41.89 | 3:00.47 |  | 🥉 x 1 | 🔥 x 1, ⚡ x 1 |
 | [Yi-Wei Chen](../../persons/yi_wei_chen/555.md) | 40+ | <i class="flag flag-TW" /> | 1:44.05 | 1:51.63 | 🏆 x 2 | 🥇 x 4, 🥈 x 19, 🥉 x 14 | 🔥 x 21, ⚡ x 20 |
 | [Yoann Lecoeur](../../persons/yoann_lecoeur/555.md) | 40+ | <i class="flag flag-FR" /> | 2:36.25 | 2:52.60 |  |  | 🔥 x 1, ⚡ x 1 |
 

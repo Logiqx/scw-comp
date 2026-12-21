@@ -6,6 +6,14 @@
 
 <span style="white-space: nowrap;">🏆 = overall winner</span>, <span style="white-space: nowrap;">🥇 = 1st senior</span>, <span style="white-space: nowrap;">🥈 = 2nd senior</span>, <span style="white-space: nowrap;">🥉 = 3rd senior</span>, <span style="white-space: nowrap;">💥 = overall record (age group)</span>, <span style="white-space: nowrap;">🔥 = PR average</span>, <span style="white-space: nowrap;">⚡ = PR single</span>.
 
+#### [2026-12-07](../../results/2026-12-07/minx.md)
+
+| # | Name | Age | 🌍 | Single | Average | Awards | Video |
+| :--: | :-- | :--: | :--: | --: | --: | :--: | :-- |
+| 1 | [Pete Lee](../../persons/pete_lee/minx.md) | 40+ | <i class="flag flag-GB" /> | 1:01.79 | 1:10.20 | 🏆 🥇 | [Desktop](https://www.facebook.com/events/1853939815646306/permalink/1861962114844076) / [Mobile](https://m.facebook.com/events/1853939815646306?view=permalink&id=1861962114844076) |
+| 2 | [Veronika Rose](../../persons/veronika_rose/minx.md) | 40+ | <i class="flag flag-SK" /> | 1:25.51 | 1:26.60 | 🥈 | [Desktop](https://www.facebook.com/events/1853939815646306/permalink/1863104494729838) / [Mobile](https://m.facebook.com/events/1853939815646306?view=permalink&id=1863104494729838) |
+| 3 | [Shen Flindell](../../persons/shen_flindell/minx.md) | 50+ | <i class="flag flag-AU" /> | 1:34.72 | 1:45.89 | 🥉 | [Desktop](https://www.facebook.com/events/1853939815646306/permalink/1867387077634913) / [Mobile](https://m.facebook.com/events/1853939815646306?view=permalink&id=1867387077634913) |
+
 #### [2026-11-23](../../results/2026-11-23/minx.md)
 
 | # | Name | Age | 🌍 | Single | Average | Awards | Video |

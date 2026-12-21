@@ -46,7 +46,7 @@
 | [Adam Leyton](../../persons/adam_leyton/pyram.md) | 40+ | <i class="flag flag-GB" /> | 4.28 | 6.60 | 🏆 x 6 | 🥇 x 6 | 🔥 x 3, ⚡ x 3 |
 | [Andrea Doerner](../../persons/andrea_doerner/pyram.md) | 40+ | <i class="flag flag-DE" /> | 11.80 | 16.07 |  | 🥉 x 1 | 🔥 x 2, ⚡ x 3 |
 | [Anthony Rochester](../../persons/anthony_rochester/pyram.md) | 40+ | <i class="flag flag-AU" /> | 6.94 | 9.16 | 🏆 x 2 | 🥇 x 4, 🥈 x 4, 🥉 x 1 | 🔥 x 5, ⚡ x 6 |
-| [Barry Loether](../../persons/barry_loether/pyram.md) | 40+ | <i class="flag flag-US" /> | 7.69 | 7.86 | 🏆 x 2 | 🥇 x 2 | 🔥 x 2, ⚡ x 2 |
+| [Barry Loether](../../persons/barry_loether/pyram.md) | 40+ | <i class="flag flag-US" /> | 6.11 | 6.99 | 🏆 x 3 | 🥇 x 3 | 🔥 x 3, ⚡ x 3 |
 | [Dan Smith](../../persons/dan_smith/pyram.md) | 50+ | <i class="flag flag-US" /> | 5.26 | 8.47 | 🏆 x 27 | 🥇 x 61, 🥈 x 68, 🥉 x 11 | 💥 x 8, 🔥 x 6, ⚡ x 3 |
 | [Daniel Houghton](../../persons/daniel_houghton/pyram.md) | 40+ | <i class="flag flag-CH" /> | 6.60 | 10.09 | 🏆 x 1 | 🥇 x 1, 🥈 x 4, 🥉 x 5 | 🔥 x 6, ⚡ x 9 |
 | [Danielle Kay](../../persons/danielle_kay/pyram.md) | 40+ | <i class="flag flag-AU" /> | 4.86 | 9.38 | 🏆 x 5 | 🥇 x 5, 🥈 x 5, 🥉 x 2 | 🔥 x 2, ⚡ x 4 |
@@ -56,6 +56,7 @@
 | [Eric Dodson](../../persons/eric_dodson/pyram.md) | 50+ | <i class="flag flag-US" /> | 6.34 | 10.82 |  | 🥇 x 1, 🥈 x 4, 🥉 x 6 | 🔥 x 11, ⚡ x 8 |
 | [Fletch Cloyes](../../persons/fletch_cloyes/pyram.md) | 50+ | <i class="flag flag-US" /> | 21.10 | 32.96 |  |  | 🔥 x 1, ⚡ x 1 |
 | [Fumiki Koseki](../../persons/fumiki_koseki/pyram.md) | 40+ | <i class="flag flag-JP" /> | 4.02 | 6.32 | 🏆 x 24 | 🥇 x 24 | 💥 x 2, 🔥 x 5, ⚡ x 5 |
+| [Gabriele Bellan](../../persons/gabriele_bellan/pyram.md) | 40+ | <i class="flag flag-IT" /> | 9.28 | 15.85 |  |  | 🔥 x 1, ⚡ x 1 |
 | [Geoff Hartnell](../../persons/geoff_hartnell/pyram.md) | 40+ | <i class="flag flag-GB" /> | 19.74 | 24.12 |  |  | 🔥 x 1, ⚡ x 1 |
 | [Glyn Brown](../../persons/glyn_brown/pyram.md) | 40+ | <i class="flag flag-GB" /> | 9.93 | 14.93 |  | 🥉 x 2 | 🔥 x 2, ⚡ x 2 |
 | [Go-ho Choi](../../persons/go_ho_choi/pyram.md) | 40+ | <i class="flag flag-KR" /> | 6.07 | 7.85 | 🏆 x 1 | 🥇 x 1 | 🔥 x 1, ⚡ x 1 |
@@ -66,7 +67,7 @@
 | [Joe Kucala](../../persons/joe_kucala/pyram.md) | 60+ | <i class="flag flag-US" /> | 6.61 | 9.62 | 🏆 x 7 | 🥇 x 7, 🥈 x 12, 🥉 x 16 | 💥 x 1, 🔥 x 17, ⚡ x 8 |
 | [Kevin Gray](../../persons/kevin_gray/pyram.md) | 50+ | <i class="flag flag-GB" /> | 3.13 | 5.50 | 🏆 x 2 | 🥇 x 2 | 💥 x 2, 🔥 x 2, ⚡ x 2 |
 | [Kristina Lim](../../persons/kristina_lim/pyram.md) | 50+ | <i class="flag flag-US" /> | 6.88 | 11.00 | 🏆 x 2 | 🥇 x 2, 🥈 x 4, 🥉 x 15 | 🔥 x 1, ⚡ x 5 |
-| [Lino Nicola Grasso](../../persons/lino_nicola_grasso/pyram.md) | 40+ | <i class="flag flag-IT" /> | 8.29 | 10.08 |  | 🥈 x 1, 🥉 x 1 | 🔥 x 2, ⚡ x 1 |
+| [Lino Nicola Grasso](../../persons/lino_nicola_grasso/pyram.md) | 40+ | <i class="flag flag-IT" /> | 8.08 | 9.83 |  | 🥈 x 2, 🥉 x 1 | 🔥 x 3, ⚡ x 2 |
 | [Lisa Kucala](../../persons/lisa_kucala/pyram.md) | 60+ | <i class="flag flag-US" /> | 5.40 | 9.42 | 🏆 x 24 | 🥇 x 30, 🥈 x 37, 🥉 x 32 | 💥 x 1, 🔥 x 12, ⚡ x 11 |
 | [Maiko Curry](../../persons/maiko_curry/pyram.md) | 40+ | <i class="flag flag-JP" /> | 10.39 | 11.56 |  | 🥉 x 2 | 🔥 x 2, ⚡ x 2 |
 | [Marcel Balzer](../../persons/marcel_balzer/pyram.md) | 40+ | <i class="flag flag-DE" /> | 10.03 | 16.55 |  | 🥉 x 3 | 🔥 x 4, ⚡ x 3 |
@@ -83,7 +84,7 @@
 | [Thierry Boisivon](../../persons/thierry_boisivon/pyram.md) | 40+ | <i class="flag flag-FR" /> | 7.44 | 9.77 |  | 🥈 x 1 | 🔥 x 1, ⚡ x 1 |
 | [Tim Shaw](../../persons/tim_shaw/pyram.md) | 50+ | <i class="flag flag-GB" /> | 7.37 | 9.87 |  | 🥈 x 2, 🥉 x 1 | 🔥 x 2, ⚡ x 2 |
 | [Vani Muthukrishnan](../../persons/vani_muthukrishnan/pyram.md) | 40+ | <i class="flag flag-IN" /> | 7.13 | 8.81 | 🏆 x 1 | 🥇 x 2, 🥈 x 1 | 🔥 x 2, ⚡ x 2 |
-| [Veronika Rose](../../persons/veronika_rose/pyram.md) | 40+ | <i class="flag flag-SK" /> | 6.11 | 8.53 | 🏆 x 7 | 🥇 x 7, 🥈 x 9, 🥉 x 6 | 🔥 x 5, ⚡ x 4 |
+| [Veronika Rose](../../persons/veronika_rose/pyram.md) | 40+ | <i class="flag flag-SK" /> | 6.11 | 8.53 | 🏆 x 7 | 🥇 x 7, 🥈 x 9, 🥉 x 7 | 🔥 x 5, ⚡ x 4 |
 | [Yi-Wei Chen](../../persons/yi_wei_chen/pyram.md) | 40+ | <i class="flag flag-TW" /> | 10.05 | 13.47 |  | 🥈 x 3, 🥉 x 2 | 🔥 x 3, ⚡ x 4 |
 
 #### Under 40

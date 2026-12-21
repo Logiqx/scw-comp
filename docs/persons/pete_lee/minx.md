@@ -14,6 +14,7 @@
 
 | Date | Age | Single | Average | Awards | Solve 1 | Solve 2 | Solve 3 | Solve 4 | Solve 5 | Video |
 | :--: | :--: | --: | --: | :--: | --: | --: | --: | --: | --: | :-- |
+| [2026-12-07](../../results/2026-12-07/minx.md) | 40+ | 1:01.79 | 1:10.20 | 🏆 🥇 | 1:11.85 | 1:10.60 | 1:39.78 | 1:08.16 | 1:01.79 | [Desktop](https://www.facebook.com/events/1853939815646306/permalink/1861962114844076) / [Mobile](https://m.facebook.com/events/1853939815646306?view=permalink&id=1861962114844076) |
 | [2026-11-23](../../results/2026-11-23/minx.md) | 40+ | 1:09.20 | 1:14.11 | 🏆 🥇 | 1:09.20 | 1:14.17 | 1:13.12 | 1:16.79 | 1:15.04 | [Desktop](https://www.facebook.com/events/2226142064598683/permalink/2231209837425239) / [Mobile](https://m.facebook.com/events/2226142064598683?view=permalink&id=2231209837425239) |
 | [2026-11-09](../../results/2026-11-09/minx.md) | 40+ | **58.46** | **1:06.12** | 🏆 🥇 🔥 ⚡ | 1:07.09 | 1:17.72 | **58.46** | 1:07.51 | 1:03.77 | [Desktop](https://www.facebook.com/events/2221988211694055/permalink/2227053937854149) / [Mobile](https://m.facebook.com/events/2221988211694055?view=permalink&id=2227053937854149) |
 | [2026-10-26](../../results/2026-10-26/minx.md) | 40+ | 1:06.98 | 1:12.81 | 🏆 🥇 | 1:08.58 | 1:11.71 | 1:06.98 | 1:32.44 | 1:18.13 | [Desktop](https://www.facebook.com/events/1851200362963343/permalink/1857737742309605) / [Mobile](https://m.facebook.com/events/1851200362963343?view=permalink&id=1857737742309605) |
