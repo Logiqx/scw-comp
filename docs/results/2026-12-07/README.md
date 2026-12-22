@@ -114,9 +114,9 @@
 
 #### [3x3x3 Blindfolded](333bf.md)
 
-<span style="white-space: nowrap;">🏆 [Shen Flindell](../../persons/shen_flindell/333bf.md) 1:26.31</span>
+<span style="white-space: nowrap;">🏆 [Toby Chamberlain](../../persons/toby_chamberlain/333bf.md) 1:10.44</span>
 
-<span style="white-space: nowrap;">🥇 [Shen Flindell](../../persons/shen_flindell/333bf.md) 1:26.31</span>, <span style="white-space: nowrap;">🥈 [Gabriele Bellan](../../persons/gabriele_bellan/333bf.md) 1:53.29</span>, <span style="white-space: nowrap;">🥉 [Veronika Rose](../../persons/veronika_rose/333bf.md) 2:00.59</span>
+<span style="white-space: nowrap;">🥇 [Toby Chamberlain](../../persons/toby_chamberlain/333bf.md) 1:10.44</span>, <span style="white-space: nowrap;">🥈 [Shen Flindell](../../persons/shen_flindell/333bf.md) 1:26.31</span>, <span style="white-space: nowrap;">🥉 [Gabriele Bellan](../../persons/gabriele_bellan/333bf.md) 1:53.29</span>
 
 ⚡ x 1 = <span style="white-space: nowrap;">[Gabriele Bellan](../../persons/gabriele_bellan/333bf.md) 1:53.29</span>
 

@@ -16,7 +16,7 @@
 | [Pyraminx](pyram.md) | 6.11 | 8.53 | 🏆 x 7 | 🥇 x 7, 🥈 x 9, 🥉 x 7 | 🔥 x 5, ⚡ x 4 |
 | [Skewb](skewb.md) | 8.54 | 10.45 |  | 🥉 x 1 | 🔥 x 3, ⚡ x 4 |
 | [Clock](clock.md) | 8.46 | 9.38 |  | 🥈 x 3, 🥉 x 11 | 🔥 x 7, ⚡ x 8 |
-| [3x3x3 BLD](333bf.md) | 1:41.82 | 2:13.96 |  | 🥉 x 15 | 🔥 x 3, ⚡ x 3 |
+| [3x3x3 BLD](333bf.md) | 1:41.82 | 2:13.96 |  | 🥉 x 14 | 🔥 x 3, ⚡ x 3 |
 
 <!-- Global site tag (gtag.js) - Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=UA-86348435-3"></script>

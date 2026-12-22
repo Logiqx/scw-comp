@@ -15,3 +15,6 @@ if [ -z "$OldDate" ]; then
 fi	
 
 NewDate=$(date -d "$OldDate + 2 weeks" +%F)
+
+# Previous comp date (for when late entries come in)	
+PrevDate=$(grep DATE= docs/responses_previous.html | sed 's/.*DATE=\(\S*\).*/\1/')

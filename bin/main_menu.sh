@@ -10,7 +10,8 @@ set +x
 cd bin
 pwd
 . ./generate_compdates.sh
-	
+
+
 ## Main menu
 while true; do
 	set +x
@@ -30,6 +31,8 @@ while true; do
 	echo -e "\t3. Create new Google Form for $NewDate"
 	echo -e "\t4. Push committed changes to GitHub"
 	echo
+	echo -e "\t9. Reprocess the previous competition results ($PrevDate)"
+	echo -e
 	echo -e "\t0. All of the above in order"
 	echo
 	echo
@@ -46,6 +49,7 @@ while true; do
 		"2") . ./generate_scrambles.sh;;
 		"3") . ./generate_newform.sh;;
 		"4") git push;;
+  		"9") . ./generate_results_previous.sh;;
 		"0") . ./generate_all.sh;;		
 	esac
 	
